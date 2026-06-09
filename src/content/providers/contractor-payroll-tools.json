@@ -1,0 +1,62 @@
+{
+  "id": "contractor-payroll-tools",
+  "stateName": "Contractor and 1099 Payment Tools",
+  "stateDescription": "Tools for businesses that pay contractors, collect payment details, track 1099 activity, and need clean contractor records.",
+  "avgCostPerWatt": "Per contractor or transaction-based",
+  "typicalPayback": "Days to 2 weeks",
+  "keyIncentives": [
+    "W-9 collection",
+    "Contractor payment history",
+    "1099 support",
+    "Approval workflows"
+  ],
+  "sampleInstallers": [
+    {
+      "name": "Contractor payment platforms",
+      "rating": 4.5,
+      "services": [
+        "Contractor onboarding",
+        "Payments",
+        "1099 workflows"
+      ],
+      "financing": [
+        "Monthly plans",
+        "Transaction fees"
+      ],
+      "description": "Helpful for teams with recurring contractor payments."
+    },
+    {
+      "name": "Payroll platforms with contractor add-ons",
+      "rating": 4.4,
+      "services": [
+        "Employee payroll",
+        "Contractor payments",
+        "Year-end forms"
+      ],
+      "financing": [
+        "Add-on fees",
+        "Per-person fees"
+      ],
+      "description": "Useful when employees and contractors should be managed together."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does software solve worker classification?",
+      "answer": "No. Classification should be reviewed separately."
+    },
+    {
+      "question": "Can contractors and employees be managed together?",
+      "answer": "Often yes, but fees and workflows vary."
+    }
+  ],
+  "quotePlacementId": "installer-quote",
+  "lastUpdated": "June 9, 2026",
+  "reviewedBy": "Payroll Software Advisor Editorial Team",
+  "factChecked": true,
+  "sources": [
+    "https://www.irs.gov/businesses/small-businesses-self-employed/employment-taxes",
+    "https://www.dol.gov/general/topic/wages/recordkeeping",
+    "https://www.sba.gov/business-guide/manage-your-business/hire-manage-employees"
+  ]
+}

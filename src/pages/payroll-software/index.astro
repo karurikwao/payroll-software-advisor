@@ -1,0 +1,98 @@
+---
+import AdSlot from "@/components/AdSlot.astro";
+import CTAButton from "@/components/CTAButton.astro";
+import DisclosureNote from "@/components/DisclosureNote.astro";
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import { comparisons, siteSettings } from "@/lib/content";
+
+const payrollComparisons = comparisons.filter((item) =>
+  item.id.includes("payroll") ||
+  item.id.includes("peo") ||
+  item.id.includes("hris") ||
+  item.id.includes("gusto") ||
+  item.id.includes("adp")
+);
+const reportCta = siteSettings.secondaryCTA ?? siteSettings.primaryCTA;
+---
+
+<BaseLayout title="Payroll Software" description="Compare payroll software, HR suites, PEO-style support, contractor payment tools, and payroll buying scenarios.">
+  <section class="bg-deep-navy py-12 text-white">
+    <div class="container-wide">
+      <h1 class="text-4xl font-black md:text-5xl">Payroll Software</h1>
+      <p class="mt-4 max-w-3xl text-lg text-gray-300">Understand payroll-only tools, HR suites, contractor payment platforms, and PEO-style support before you commit to a provider contract.</p>
+    </div>
+  </section>
+
+  <section class="container-wide grid gap-8 py-12 lg:grid-cols-[minmax(0,1fr)_340px]">
+    <article>
+      <div class="surface-card p-6">
+        <h2 class="text-2xl font-black text-deep-navy">When a Payroll Software Upgrade Can Make Sense</h2>
+        <div class="mt-5 grid gap-4 sm:grid-cols-2">
+          {[
+            "Manual payroll checks, spreadsheets, or accountant handoffs take too long",
+            "Employee count, contractors, or pay schedules are getting harder to track",
+            "Remote or multi-state employees need cleaner setup and reporting",
+            "HR, benefits, time tracking, and accounting records are scattered across tools",
+          ].map((item) => <div class="rounded-xl bg-green-50 p-4 text-sm font-bold text-deep-navy">{item}</div>)}
+        </div>
+        <div class="mt-6">
+          <CTAButton
+            href="/tools/payroll-software-savings-calculator/"
+            label="Estimate Payroll Cost"
+            variant="green"
+            placementId="guide-banner"
+            offerId="payroll-buying-checklist"
+            partnerId="advisor-site"
+          />
+        </div>
+      </div>
+
+      <section class="my-8">
+        <h2 class="text-2xl font-black text-deep-navy">Payroll Software Comparisons</h2>
+        <div class="mt-4 grid gap-4 sm:grid-cols-2">
+          {payrollComparisons.map((item) => (
+            <a href={`/compare/${item.path}/`} class="surface-card p-5 transition hover:-translate-y-1 hover:shadow-xl">
+              <h3 class="font-black text-deep-navy">{item.title}</h3>
+              <p class="mt-2 text-sm text-gray-600">{item.description}</p>
+            </a>
+          ))}
+        </div>
+      </section>
+
+      <section class="my-8 rounded-2xl border border-gray-300 bg-slate-50 p-6">
+        <p class="text-xs font-black uppercase tracking-wider text-bright-orange">Before you request quotes</p>
+        <h2 class="mt-2 text-2xl font-black text-deep-navy">Bring providers the same payroll baseline</h2>
+        <div class="mt-5 grid gap-4 sm:grid-cols-3">
+          {[
+            ["People", "Employees, contractors, states, pay schedules, and hourly or salaried groups"],
+            ["Workflow", "Time tracking, benefits, accounting sync, approvals, tax notices, and year-end forms"],
+            ["Contract", "Base fees, per-person costs, setup, extra payroll runs, support, and cancellation terms"],
+          ].map(([label, detail]) => (
+            <div class="rounded-xl bg-yellow-50 p-4">
+              <p class="font-black text-deep-navy">{label}</p>
+              <p class="mt-2 text-sm leading-relaxed text-gray-600">{detail}</p>
+            </div>
+          ))}
+        </div>
+        {reportCta && (
+          <div class="mt-6">
+            <CTAButton
+              href={reportCta.href}
+              label={reportCta.label}
+              placementId="bottom-lead"
+              offerId={reportCta.offerId}
+              partnerId={reportCta.partnerId}
+            />
+          </div>
+        )}
+      </section>
+
+      <DisclosureNote />
+    </article>
+
+    <aside class="space-y-6">
+      <AdSlot placementId="guide-banner" compact />
+      <AdSlot placementId="bottom-lead" compact />
+    </aside>
+  </section>
+</BaseLayout>

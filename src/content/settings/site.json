@@ -1,0 +1,264 @@
+{
+  "siteId": "payrollSoftwareAdvisor",
+  "siteName": "Payroll Software Advisor",
+  "siteShortName": "Payroll Advisor",
+  "nicheName": "Payroll Software",
+  "audienceName": "Small business owners comparing payroll software, HR tools, and provider contracts",
+  "domain": "payrollsoftwareadvisor.com",
+  "siteUrl": "https://payrollsoftwareadvisor.com",
+  "tagline": "Compare payroll software, pricing, and compliance workflows before you choose a provider.",
+  "description": "Estimate payroll software costs, compare provider categories, and learn what to ask before moving payroll, HR, tax filing, and contractor payments into a new system.",
+  "email": "hello@payrollsoftwareadvisor.com",
+  "ogImage": "/og-image.svg",
+  "logo": {
+    "primaryText": "Payroll Software",
+    "secondaryText": "Advisor",
+    "icon": "card"
+  },
+  "primaryCTA": {
+    "label": "Estimate Payroll Cost",
+    "href": "/tools/payroll-software-savings-calculator/",
+    "placementId": "home-hero",
+    "offerId": "payroll-buying-checklist",
+    "partnerId": "advisor-site"
+  },
+  "secondaryCTA": {
+    "label": "Get Payroll Report",
+    "href": "/advisor-report/",
+    "placementId": "home-hero",
+    "offerId": "payroll-buying-checklist",
+    "partnerId": "advisor-site"
+  },
+  "colors": {
+    "solarYellow": "#FACC15",
+    "deepNavy": "#07111F",
+    "brightOrange": "#C2410C",
+    "softGreen": "#0F766E",
+    "lightGray": "#E5E7EB"
+  },
+  "routes": {
+    "toolsBase": "/tools/",
+    "questionsBase": "/questions/",
+    "comparisonsBase": "/compare/",
+    "guidesBase": "/guides/",
+    "providersBase": "/providers/",
+    "providerLabel": "Providers",
+    "providerSingularLabel": "Provider",
+    "reportPath": "/advisor-report/",
+    "reportLabel": "Payroll Software Report",
+    "solutionsPath": "/payroll-software/",
+    "solutionsLabel": "Payroll Software"
+  },
+  "providerDirectory": {
+    "indexTitle": "Payroll Software Provider Categories",
+    "indexDescription": "Provider-style listings for payroll software, HR suites, contractor payment tools, and payroll service categories.",
+    "metricOneLabel": "Typical monthly price",
+    "metricTwoLabel": "Implementation timeline",
+    "notesLabel": "Selection Notes",
+    "listingsLabel": "Sample Provider Categories",
+    "servicesLabel": "Capabilities",
+    "financingLabel": "Contract Options"
+  },
+  "profile": {
+    "storageKey": "payrollSoftwareAdvisor.profile.v1",
+    "fields": [
+      {
+        "id": "employeeCount",
+        "label": "Employees",
+        "type": "text",
+        "placeholder": "25"
+      },
+      {
+        "id": "contractorCount",
+        "label": "Contractors",
+        "type": "text",
+        "placeholder": "8"
+      },
+      {
+        "id": "payFrequency",
+        "label": "Pay Frequency",
+        "type": "select",
+        "placeholder": "Select frequency",
+        "options": [
+          [
+            "weekly",
+            "Weekly"
+          ],
+          [
+            "biweekly",
+            "Biweekly"
+          ],
+          [
+            "semimonthly",
+            "Semimonthly"
+          ],
+          [
+            "monthly",
+            "Monthly"
+          ]
+        ]
+      },
+      {
+        "id": "currentMonthlyCost",
+        "label": "Current Monthly Cost",
+        "type": "text",
+        "placeholder": "650"
+      },
+      {
+        "id": "newMonthlyCost",
+        "label": "Target Monthly Cost",
+        "type": "text",
+        "placeholder": "475"
+      },
+      {
+        "id": "hrNeeds",
+        "label": "HR Needs",
+        "type": "select",
+        "placeholder": "Select need",
+        "options": [
+          [
+            "payroll-only",
+            "Payroll only"
+          ],
+          [
+            "payroll-hr",
+            "Payroll + HR"
+          ],
+          [
+            "payroll-benefits",
+            "Payroll + benefits"
+          ],
+          [
+            "peo",
+            "PEO-style support"
+          ]
+        ]
+      }
+    ]
+  },
+  "leadCapture": {
+    "enabled": true,
+    "defaultEndpoint": "/api/submissions"
+  },
+  "analytics": {
+    "enabled": false,
+    "provider": "",
+    "measurementId": ""
+  },
+  "admin": {
+    "showInNavigation": false
+  },
+  "socialLinks": [],
+  "footerText": "Payroll software calculators, comparisons, and quote-prep content for small business teams.",
+  "nav": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Payroll Cost Calculator",
+      "href": "/tools/payroll-software-savings-calculator/"
+    },
+    {
+      "label": "Questions",
+      "href": "/questions/"
+    },
+    {
+      "label": "Compare",
+      "href": "/compare/"
+    },
+    {
+      "label": "Payroll Software",
+      "href": "/payroll-software/"
+    },
+    {
+      "label": "Providers",
+      "href": "/providers/"
+    },
+    {
+      "label": "Guides",
+      "href": "/guides/"
+    },
+    {
+      "label": "Get My Payroll Report",
+      "href": "/advisor-report/",
+      "highlight": true
+    }
+  ],
+  "footer": {
+    "resources": [
+      {
+        "href": "/tools/payroll-software-savings-calculator/",
+        "label": "Payroll Cost Calculator"
+      },
+      {
+        "href": "/tools/payroll-provider-cost-comparison/",
+        "label": "Provider Cost Comparison"
+      },
+      {
+        "href": "/tools/per-employee-payroll-cost-calculator/",
+        "label": "Per-Employee Cost Calculator"
+      },
+      {
+        "href": "/tools/payroll-implementation-budget-calculator/",
+        "label": "Implementation Budget Calculator"
+      },
+      {
+        "href": "/tools/contractor-vs-employee-payroll-cost-calculator/",
+        "label": "Contractor Payroll Calculator"
+      }
+    ],
+    "explore": [
+      {
+        "href": "/questions/",
+        "label": "Payroll Software Questions"
+      },
+      {
+        "href": "/compare/",
+        "label": "Compare Options"
+      },
+      {
+        "href": "/payroll-software/",
+        "label": "Payroll Software"
+      },
+      {
+        "href": "/providers/",
+        "label": "Find Providers"
+      },
+      {
+        "href": "/guides/",
+        "label": "Payroll Guides"
+      }
+    ],
+    "company": [
+      {
+        "href": "/about/",
+        "label": "About"
+      },
+      {
+        "href": "/contact/",
+        "label": "Contact"
+      },
+      {
+        "href": "/privacy/",
+        "label": "Privacy Policy"
+      },
+      {
+        "href": "/affiliate-disclosure/",
+        "label": "Affiliate Disclosure"
+      },
+      {
+        "href": "/disclaimer/",
+        "label": "Disclaimer"
+      },
+      {
+        "href": "/terms/",
+        "label": "Terms of Service"
+      }
+    ]
+  },
+  "disclosureText": "Payroll Software Advisor may earn compensation from partner links or quote requests. Editorial guidance is educational and independent.",
+  "affiliateDisclosureText": "Payroll Software Advisor may earn compensation from partner links or quote requests. Editorial guidance is educational and independent.",
+  "estimateDisclaimer": "Payroll software estimates are educational only. Actual pricing, taxes, filings, contractor handling, HR features, support, integrations, and provider availability vary by business and jurisdiction.",
+  "calculatorDisclaimerText": "Payroll software calculator results are educational estimates only and are not quotes, tax advice, legal advice, or purchasing recommendations."
+}

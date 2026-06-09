@@ -1,0 +1,55 @@
+{
+  "id": "multi-state-payroll-software",
+  "title": "What Should I Check for Multi-State Payroll Software?",
+  "description": "For multi-state payroll, check state registrations, tax filing support, local taxes, remote-work setup, paid leave tracking, reporting, and support expertise.",
+  "category": "Multi-state",
+  "path": "multi-state-payroll-software",
+  "quickAnswer": "For multi-state payroll, check state registrations, tax filing support, local taxes, remote-work setup, paid leave tracking, reporting, and support expertise.",
+  "bestFor": [
+    "Remote or distributed teams",
+    "Businesses hiring in new states",
+    "Owners comparing state coverage claims"
+  ],
+  "notBestFor": [
+    "Single-state teams with no remote hiring plans",
+    "Companies needing legal advice on nexus or registration questions"
+  ],
+  "scenario": {
+    "title": "Remote hiring payroll review",
+    "details": [
+      "An employee moves to a new state.",
+      "The business needs state setup, withholding, reporting, and payroll records.",
+      "The provider should explain what it supports and what the employer must handle."
+    ]
+  },
+  "factors": [
+    "State registration workflow",
+    "Local tax support",
+    "Remote employee setup",
+    "Paid leave tracking",
+    "Support escalation"
+  ],
+  "faqs": [
+    {
+      "question": "Does every payroll provider support every state?",
+      "answer": "Many support broad U.S. payroll coverage, but local taxes, features, and support depth vary."
+    },
+    {
+      "question": "Can software tell me where to register?",
+      "answer": "Software may provide prompts, but registration and nexus questions should be verified with qualified advisors."
+    }
+  ],
+  "relatedQuestions": [
+    "payroll-compliance-features-to-check",
+    "payroll-software-vs-peo"
+  ],
+  "ctaPlacementId": "question-inline",
+  "lastUpdated": "June 9, 2026",
+  "reviewedBy": "Payroll Software Advisor Editorial Team",
+  "factChecked": true,
+  "sources": [
+    "https://www.irs.gov/businesses/small-businesses-self-employed/employment-taxes",
+    "https://www.dol.gov/general/topic/wages/recordkeeping",
+    "https://www.sba.gov/business-guide/manage-your-business/hire-manage-employees"
+  ]
+}

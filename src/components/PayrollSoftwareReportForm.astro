@@ -1,0 +1,212 @@
+---
+import { siteSettings } from "@/lib/content";
+
+const profileKey = siteSettings.profile?.storageKey ?? "payrollSoftwareAdvisor.profile.v1";
+const submissionEndpoint = siteSettings.leadCapture?.defaultEndpoint || "/api/submissions";
+---
+
+<section
+  class="grid gap-6 lg:grid-cols-[0.9fr_1.1fr]"
+  data-payroll-report-form
+  data-profile-key={profileKey}
+  data-submission-endpoint={submissionEndpoint}
+>
+  <div class="surface-card p-6">
+    <p class="text-xs font-black uppercase tracking-wider text-bright-orange">Payroll report builder</p>
+    <h2 class="mt-2 text-2xl font-black text-deep-navy">Payroll Software Readiness Report</h2>
+    <p class="mt-2 text-sm leading-relaxed text-gray-600">Enter a few planning details to get a practical payroll software readiness snapshot.</p>
+
+    <div class="mt-6 grid gap-4">
+      <label class="text-sm font-bold text-deep-navy">
+        Employees
+        <input data-report-field="employeeCount" class="mt-1.5 w-full rounded-xl border border-gray-300 px-4 py-3" inputmode="numeric" placeholder="25" />
+      </label>
+      <label class="text-sm font-bold text-deep-navy">
+        Contractors
+        <input data-report-field="contractorCount" class="mt-1.5 w-full rounded-xl border border-gray-300 px-4 py-3" inputmode="numeric" placeholder="8" />
+      </label>
+      <label class="text-sm font-bold text-deep-navy">
+        States with employees
+        <input data-report-field="stateCount" class="mt-1.5 w-full rounded-xl border border-gray-300 px-4 py-3" inputmode="numeric" placeholder="2" />
+      </label>
+      <label class="text-sm font-bold text-deep-navy">
+        Current monthly payroll cost
+        <input data-report-field="currentMonthlyCost" class="mt-1.5 w-full rounded-xl border border-gray-300 px-4 py-3" inputmode="decimal" placeholder="650" />
+      </label>
+      <label class="text-sm font-bold text-deep-navy">
+        Target monthly software cost
+        <input data-report-field="newMonthlyCost" class="mt-1.5 w-full rounded-xl border border-gray-300 px-4 py-3" inputmode="decimal" placeholder="475" />
+      </label>
+      <label class="text-sm font-bold text-deep-navy">
+        Main payroll challenge
+        <select data-report-field="challenge" class="mt-1.5 w-full rounded-xl border border-gray-300 px-4 py-3">
+          <option value="">Select challenge</option>
+          <option value="manual-work">Manual work and spreadsheets</option>
+          <option value="tax-filings">Tax filing confidence</option>
+          <option value="multi-state">Multi-state or remote employees</option>
+          <option value="contractors">Contractor payments and forms</option>
+          <option value="hr-suite">Payroll plus HR and benefits</option>
+        </select>
+      </label>
+      <label class="text-sm font-bold text-deep-navy">
+        Payroll timing
+        <select data-report-field="timeline" class="mt-1.5 w-full rounded-xl border border-gray-300 px-4 py-3">
+          <option value="">Select timeline</option>
+          <option value="this-month">This month</option>
+          <option value="quarter">This quarter</option>
+          <option value="year-end">Before year-end</option>
+          <option value="research">Just researching</option>
+        </select>
+      </label>
+    </div>
+
+    <button type="button" class="focus-ring mt-6 w-full rounded-xl bg-bright-orange px-6 py-3 font-bold text-white shadow-lg hover:bg-orange-600" data-generate-payroll-report>
+      Generate Payroll Report
+    </button>
+    <p class="mt-3 text-xs leading-relaxed text-gray-500">Educational estimate only. Do not enter employee SSNs, tax IDs, bank details, or private payroll records.</p>
+  </div>
+
+  <div class="surface-card p-6">
+    <p class="text-xs font-black uppercase tracking-wider text-soft-green">Readiness results</p>
+    <div class="mt-4 min-h-96" data-report-results>
+      <div class="flex min-h-80 flex-col items-center justify-center rounded-xl border border-dashed border-gray-300 bg-slate-50 p-6 text-center text-gray-500">
+        <p class="text-sm font-bold">Your payroll software report will appear here.</p>
+      </div>
+    </div>
+    <p class="mt-3 text-sm font-bold" data-report-status aria-live="polite"></p>
+  </div>
+</section>
+
+<script>
+  const readPayrollProfile = (profileKey) => {
+    try {
+      return JSON.parse(localStorage.getItem(profileKey) || "{}");
+    } catch {
+      return {};
+    }
+  };
+
+  const writePayrollProfile = (profileKey, updates) => {
+    const next = { ...readPayrollProfile(profileKey), ...updates };
+    localStorage.setItem(profileKey, JSON.stringify(next));
+    return next;
+  };
+
+  const money = (value) => new Intl.NumberFormat("en-US", { style: "currency", currency: "USD", maximumFractionDigits: 0 }).format(value);
+  const numberValue = (value, fallback = 0) => {
+    const parsed = Number.parseFloat(String(value || "").replace(/[^0-9.-]/g, ""));
+    return Number.isFinite(parsed) ? parsed : fallback;
+  };
+
+  const savePayrollReport = async (endpoint, payload, status) => {
+    try {
+      const response = await fetch(endpoint, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload),
+      });
+      if (!response.ok) throw new Error("report_save_failed");
+      if (status) {
+        status.className = "mt-3 text-sm font-bold text-soft-green";
+        status.textContent = "Payroll report saved for admin review.";
+      }
+    } catch {
+      if (status) {
+        status.className = "mt-3 text-sm font-bold text-bright-orange";
+        status.textContent = "Report generated locally. Connect the database to save it for admin review.";
+      }
+    }
+  };
+
+  document.querySelectorAll("[data-payroll-report-form]").forEach((form) => {
+    const profileKey = form.getAttribute("data-profile-key") || "payrollSoftwareAdvisor.profile.v1";
+    const submissionEndpoint = form.getAttribute("data-submission-endpoint") || "/api/submissions";
+    const results = form.querySelector("[data-report-results]");
+    const status = form.querySelector("[data-report-status]");
+    const profile = readPayrollProfile(profileKey);
+
+    form.querySelectorAll("[data-report-field]").forEach((field) => {
+      const key = field.getAttribute("data-report-field");
+      if (key && profile[key]) field.value = profile[key];
+      field.addEventListener("change", () => {
+        if (key) writePayrollProfile(profileKey, { [key]: field.value });
+      });
+      field.addEventListener("input", () => {
+        if (key) writePayrollProfile(profileKey, { [key]: field.value });
+      });
+    });
+
+    form.querySelector("[data-generate-payroll-report]")?.addEventListener("click", () => {
+      const values = {};
+      form.querySelectorAll("[data-report-field]").forEach((field) => {
+        const key = field.getAttribute("data-report-field");
+        if (key) values[key] = field.value;
+      });
+      writePayrollProfile(profileKey, values);
+
+      const employees = numberValue(values.employeeCount, 15);
+      const contractors = numberValue(values.contractorCount, 0);
+      const states = Math.max(1, numberValue(values.stateCount, 1));
+      const current = numberValue(values.currentMonthlyCost, 650);
+      const target = numberValue(values.newMonthlyCost, Math.max(250, employees * 12 + contractors * 6 + 80));
+      const monthlySavings = current - target;
+      const annualSavings = monthlySavings * 12;
+      const complexity = Math.min(100, Math.round(employees * 0.8 + contractors * 1.2 + states * 10));
+      const readiness = Math.max(35, Math.min(96, 100 - Math.round(complexity / 3) + (values.timeline === "research" ? -5 : 5)));
+      const setupBudget = Math.max(300, Math.round((employees + contractors) * 18 + states * 150));
+
+      const recommendations = [
+        states > 1 ? "Ask vendors to document state and local payroll tax support." : "Confirm state payroll setup and tax account responsibilities.",
+        contractors > 0 ? "Compare contractor onboarding, payment, and year-end form support." : "Keep contractor support on the checklist if hiring plans may change.",
+        values.challenge === "hr-suite" ? "Evaluate payroll plus HRIS suites, not only payroll-only tools." : "Start with payroll workflow fit, then decide whether HR add-ons are worth it.",
+        "Request line-item pricing for base fees, per-person fees, setup, extra payroll runs, and year-end forms."
+      ];
+
+      const resultSummary = {
+        readinessScore: readiness,
+        estimatedMonthlySavings: monthlySavings,
+        estimatedAnnualSavings: annualSavings,
+        suggestedSetupBudget: setupBudget,
+        complexityScore: complexity
+      };
+
+      if (results) {
+        results.innerHTML = `
+          <div class="space-y-5">
+            <div class="rounded-xl bg-deep-navy p-5 text-white">
+              <p class="text-sm text-gray-300">Payroll readiness score</p>
+              <p class="mt-1 text-5xl font-black">${readiness}</p>
+              <p class="mt-2 text-sm text-gray-300">Higher scores mean your requirements are easier to compare across vendors.</p>
+            </div>
+            <div class="grid gap-4 sm:grid-cols-2">
+              <div class="rounded-xl bg-blue-50 p-4"><p class="text-sm text-gray-600">Estimated target monthly cost</p><p class="text-2xl font-black text-deep-navy">${money(target)}</p></div>
+              <div class="rounded-xl bg-green-50 p-4"><p class="text-sm text-gray-600">Estimated annual savings</p><p class="text-2xl font-black text-deep-navy">${money(annualSavings)}</p></div>
+              <div class="rounded-xl bg-yellow-50 p-4"><p class="text-sm text-gray-600">Suggested setup budget</p><p class="text-2xl font-black text-deep-navy">${money(setupBudget)}</p></div>
+              <div class="rounded-xl bg-orange-50 p-4"><p class="text-sm text-gray-600">Complexity score</p><p class="text-2xl font-black text-deep-navy">${complexity}</p></div>
+            </div>
+            <div>
+              <h3 class="font-black text-deep-navy">Recommended vendor questions</h3>
+              <ul class="mt-3 space-y-2 text-sm leading-relaxed text-gray-600">
+                ${recommendations.map((item) => `<li class="rounded-lg bg-slate-50 p-3">${item}</li>`).join("")}
+              </ul>
+            </div>
+            <a class="mt-6 block rounded-xl bg-deep-navy px-6 py-3 text-center font-bold text-white" href="mailto:?subject=Payroll%20Software%20Readiness%20Report&body=My%20estimated%20payroll%20software%20readiness%20score%20is%20${readiness}.">Email My Report</a>
+          </div>
+        `;
+      }
+
+      savePayrollReport(submissionEndpoint, {
+        category: "advisor_report",
+        type: "payroll_software_report",
+        profile: values,
+        resultSummary,
+        pageSlug: window.location.pathname,
+        source: "payroll-report-form",
+        metadata: {
+          currentUrl: window.location.href,
+          generatedAt: new Date().toISOString(),
+        },
+      }, status);
+    });
+  });
+</script>

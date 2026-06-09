@@ -1,0 +1,19 @@
+{
+  "id": "payroll-implementation-budget-calculator",
+  "title": "Payroll Implementation Budget Calculator",
+  "description": "Compare the cost of staying with current payroll processes versus a new platform rollout over a defined period.",
+  "calculatorType": "generic-cost-comparison",
+  "icon": "shield",
+  "path": "payroll-implementation-budget-calculator",
+  "category": "Implementation",
+  "resultPlacementId": "calculator-results",
+  "sidebarPlacementId": "tools-detail-sidebar",
+  "lastUpdated": "June 9, 2026",
+  "reviewedBy": "Payroll Software Advisor Editorial Team",
+  "factChecked": true,
+  "sources": [
+    "https://www.irs.gov/businesses/small-businesses-self-employed/employment-taxes",
+    "https://www.dol.gov/general/topic/wages/recordkeeping",
+    "https://www.sba.gov/business-guide/manage-your-business/hire-manage-employees"
+  ]
+}

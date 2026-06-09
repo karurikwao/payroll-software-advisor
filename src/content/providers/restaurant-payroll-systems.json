@@ -1,0 +1,62 @@
+{
+  "id": "restaurant-payroll-systems",
+  "stateName": "Restaurant Payroll Systems",
+  "stateDescription": "Payroll software categories for tipped employees, hourly teams, time tracking, scheduling, overtime, and location-based reporting.",
+  "avgCostPerWatt": "Per employee plus time tools",
+  "typicalPayback": "2-6 week rollout",
+  "keyIncentives": [
+    "Time tracking",
+    "Tip workflows",
+    "Overtime reporting",
+    "Multi-location support"
+  ],
+  "sampleInstallers": [
+    {
+      "name": "Payroll with time tracking",
+      "rating": 4.6,
+      "services": [
+        "Clock-in data",
+        "Payroll sync",
+        "Approvals"
+      ],
+      "financing": [
+        "Monthly plans",
+        "Module add-ons"
+      ],
+      "description": "Useful when hours and overtime are the main payroll risk."
+    },
+    {
+      "name": "Restaurant HR/payroll suites",
+      "rating": 4.5,
+      "services": [
+        "Payroll",
+        "Scheduling",
+        "Onboarding"
+      ],
+      "financing": [
+        "Tiered subscriptions",
+        "Implementation fees"
+      ],
+      "description": "Good fit for operators wanting fewer disconnected systems."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Should restaurants prioritize time tracking?",
+      "answer": "Usually yes, because hourly rules, approvals, and payroll sync matter."
+    },
+    {
+      "question": "Do tip rules vary?",
+      "answer": "Yes. Verify workflow and compliance support for your exact jurisdiction."
+    }
+  ],
+  "quotePlacementId": "installer-quote",
+  "lastUpdated": "June 9, 2026",
+  "reviewedBy": "Payroll Software Advisor Editorial Team",
+  "factChecked": true,
+  "sources": [
+    "https://www.irs.gov/businesses/small-businesses-self-employed/employment-taxes",
+    "https://www.dol.gov/general/topic/wages/recordkeeping",
+    "https://www.sba.gov/business-guide/manage-your-business/hire-manage-employees"
+  ]
+}

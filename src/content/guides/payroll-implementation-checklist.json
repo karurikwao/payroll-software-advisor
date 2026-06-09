@@ -1,0 +1,44 @@
+{
+  "id": "payroll-implementation-checklist",
+  "title": "Payroll Implementation Checklist",
+  "description": "Prepare employee records, tax accounts, historical payroll data, integrations, and approval workflows before switching payroll systems.",
+  "path": "payroll-implementation-checklist",
+  "keyTakeaways": [
+    "Clean employee data before importing.",
+    "Plan year-to-date payroll history carefully.",
+    "Test payroll outputs before the first live run."
+  ],
+  "sections": [
+    {
+      "title": "Gather records",
+      "content": "Collect employee profiles, contractor details, tax account information, pay schedules, deduction rules, benefits deductions, time tracking workflows, and year-to-date payroll data."
+    },
+    {
+      "title": "Assign owners",
+      "content": "Name one payroll owner, one accounting reviewer, and one provider contact. Clear ownership prevents late changes from getting lost."
+    },
+    {
+      "title": "Run a test",
+      "content": "A mock or parallel payroll run can reveal wrong deductions, missing employees, pay-code issues, and integration problems before live payroll."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Should I switch payroll mid-year?",
+      "answer": "It can work, but year-to-date history and tax setup need careful validation."
+    },
+    {
+      "question": "Do I need accounting involved?",
+      "answer": "Usually yes, because payroll expenses, liabilities, and tax payments need to match the books."
+    }
+  ],
+  "bannerPlacementId": "guide-banner",
+  "lastUpdated": "June 9, 2026",
+  "reviewedBy": "Payroll Software Advisor Editorial Team",
+  "factChecked": true,
+  "sources": [
+    "https://www.irs.gov/businesses/small-businesses-self-employed/employment-taxes",
+    "https://www.dol.gov/general/topic/wages/recordkeeping",
+    "https://www.sba.gov/business-guide/manage-your-business/hire-manage-employees"
+  ]
+}

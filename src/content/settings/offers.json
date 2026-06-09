@@ -1,0 +1,49 @@
+{
+  "offers": [
+    {
+      "id": "payroll-buying-checklist",
+      "enabled": true,
+      "title": "Payroll Software Buying Checklist",
+      "subtitle": "Estimate monthly cost, map payroll requirements, and collect vendor questions before demos.",
+      "buttonText": "Start Cost Estimate",
+      "destinationUrl": "/tools/payroll-software-savings-calculator/",
+      "partnerId": "advisor-site",
+      "partnerName": "Payroll Software Advisor",
+      "disclosureLabel": "Educational estimate",
+      "placementIds": [
+        "home-hero",
+        "calculator-results",
+        "questions-index-hero",
+        "question-inline",
+        "guides-index-hero",
+        "guide-banner",
+        "bottom-lead",
+        "global-footer"
+      ],
+      "priority": 100
+    },
+    {
+      "id": "payroll-provider-comparison",
+      "enabled": true,
+      "title": "Compare Payroll Provider Categories",
+      "subtitle": "Review payroll-only tools, HR suites, contractor payment platforms, and PEO-style options.",
+      "buttonText": "Compare Providers",
+      "destinationUrl": "/providers/",
+      "partnerId": "payroll-provider-partners",
+      "partnerName": "Payroll Software Advisor",
+      "disclosureLabel": "Provider comparison",
+      "placementIds": [
+        "homepage-promo",
+        "question-sidebar",
+        "compare-index-hero",
+        "comparison-affiliate",
+        "compare-table",
+        "providers-index-hero",
+        "installer-quote",
+        "providers-detail-bottom",
+        "partner-card"
+      ],
+      "priority": 90
+    }
+  ]
+}

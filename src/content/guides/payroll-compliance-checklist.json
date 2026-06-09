@@ -1,0 +1,44 @@
+{
+  "id": "payroll-compliance-checklist",
+  "title": "Payroll Compliance Checklist",
+  "description": "Questions to ask about payroll tax filing, recordkeeping, permissions, audit trails, state coverage, and correction workflows.",
+  "path": "payroll-compliance-checklist",
+  "keyTakeaways": [
+    "Software helps, but employers still own accurate setup and review.",
+    "State and local coverage should be verified.",
+    "Audit trails and permissions matter as teams grow."
+  ],
+  "sections": [
+    {
+      "title": "Tax filing and deposits",
+      "content": "Ask which tax filings, deposits, new-hire reports, and year-end forms are supported. Confirm who handles notices and how corrections work."
+    },
+    {
+      "title": "Recordkeeping and permissions",
+      "content": "Look for role-based access, approval logs, employee self-service records, document storage, and reports that support wage and hour recordkeeping."
+    },
+    {
+      "title": "Remote and multi-state teams",
+      "content": "For each state, ask what setup is required, which taxes are supported, and whether local tax or paid-leave workflows need additional configuration."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can payroll software guarantee compliance?",
+      "answer": "No. It supports workflows, but setup, classification, approvals, and review still matter."
+    },
+    {
+      "question": "What should I avoid uploading to quote forms?",
+      "answer": "Do not upload SSNs, bank details, tax IDs, or employee records to generic lead forms."
+    }
+  ],
+  "bannerPlacementId": "guide-banner",
+  "lastUpdated": "June 9, 2026",
+  "reviewedBy": "Payroll Software Advisor Editorial Team",
+  "factChecked": true,
+  "sources": [
+    "https://www.irs.gov/businesses/small-businesses-self-employed/employment-taxes",
+    "https://www.dol.gov/general/topic/wages/recordkeeping",
+    "https://www.sba.gov/business-guide/manage-your-business/hire-manage-employees"
+  ]
+}

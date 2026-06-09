@@ -1,0 +1,28 @@
+{
+  "slots": [
+    {
+      "placementId": "home-hero",
+      "enabled": true,
+      "title": "Build a payroll shortlist before demos",
+      "subtitle": "Compare cost, tax filing, HR features, contractor payments, time tracking, and support requirements in one place.",
+      "buttonText": "Use Payroll Calculator",
+      "destinationUrl": "/tools/payroll-software-savings-calculator/",
+      "partnerId": "advisor-site",
+      "partnerName": "Payroll Software Advisor",
+      "disclosureLabel": "Advisor tool",
+      "priority": 90
+    },
+    {
+      "placementId": "bottom-lead",
+      "enabled": true,
+      "title": "Need clean payroll quote prep?",
+      "subtitle": "Save your employee count, contractor count, integrations, and decision criteria for admin review.",
+      "buttonText": "Get Payroll Report",
+      "destinationUrl": "/advisor-report/",
+      "partnerId": "advisor-site",
+      "partnerName": "Payroll Software Advisor",
+      "disclosureLabel": "Quote prep",
+      "priority": 80
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+@import "tailwindcss" source("../");
+@source inline("backdrop-blur bg-blue-50 bg-bright-orange bg-bright-orange/10 bg-current bg-deep-navy bg-gradient-to-br bg-gradient-to-r bg-green-50 bg-light-gray bg-soft-green bg-soft-green/10 bg-solar-yellow bg-solar-yellow/10 bg-solar-yellow/30 bg-white bg-white/10 bg-white/5 bg-white/95 bg-yellow-50 block border border-b border-bright-orange/20 border-collapse border-gray-100 border-gray-200 border-gray-300 border-soft-green/20 border-solar-yellow/20 border-t border-white/10 container-wide cursor-pointer divide-gray-100 divide-y flex flex-col flex-wrap focus-ring font-black font-bold font-mono font-semibold from-blue-50 from-bright-orange from-deep-navy from-green-50 from-orange-50 from-white gap-1 gap-10 gap-2 gap-3 gap-4 gap-5 gap-6 gap-8 gap-x-5 gap-y-2 grid grid-cols-2 group h-0.5 h-10 h-12 h-16 h-20 h-4 h-40 h-5 h-6 h-full hidden hover:-translate-y-0.5 hover:-translate-y-1 hover:bg-blue-700 hover:bg-blue-900 hover:bg-bright-orange hover:bg-green-50 hover:bg-green-600 hover:bg-light-gray hover:bg-orange-50 hover:bg-orange-600 hover:bg-slate-800 hover:bg-yellow-400 hover:border-bright-orange hover:border-soft-green hover:shadow-xl hover:text-bright-orange hover:text-gray-300 hover:text-white inline-flex items-center items-end items-start justify-between justify-center leading-relaxed leading-tight lg:col-span-2 lg:flex lg:grid-cols-[1.05fr_0.95fr] lg:grid-cols-[1.1fr_0.9fr] lg:grid-cols-[1fr_1fr] lg:grid-cols-[1fr_320px] lg:grid-cols-[1fr_auto] lg:grid-cols-[2fr_1fr] lg:grid-cols-[minmax(0,1fr)_340px] lg:grid-cols-2 lg:grid-cols-3 lg:grid-cols-4 lg:hidden lg:items-center lg:items-start lg:px-8 lg:py-16 list-disc max-h-96 max-w-2xl max-w-3xl max-w-7xl mb-2 mb-3 mb-4 mb-5 mb-6 md:grid-cols-[1fr_1fr_auto_auto] md:grid-cols-2 md:grid-cols-4 md:items-end md:p-12 md:text-5xl md:text-6xl min-h-44 min-h-56 min-h-64 min-h-80 min-h-96 min-h-screen min-w-[680px] min-w-80 min-w-full ml-2 mt-1 mt-1.5 mt-10 mt-12 mt-2 mt-3 mt-4 mt-5 mt-6 mt-7 mt-8 mx-auto my-10 my-12 my-6 my-8 overflow-auto overflow-hidden overflow-x-auto p-0 p-2 p-3 p-4 p-5 p-6 p-8 pb-12 pb-16 pb-6 pl-5 prose-solar pt-8 px-3 px-4 px-5 px-6 py-1 py-12 py-16 py-2 py-3 py-4 py-6 py-8 rounded rounded-2xl rounded-full rounded-lg rounded-xl shadow-2xl shadow-lg shadow-md shadow-sm shrink-0 sm:flex-row sm:grid-cols-2 sm:grid-cols-3 sm:items-center sm:items-start sm:justify-between sm:px-6 space-y-1 space-y-2 space-y-3 space-y-4 space-y-6 sticky surface-card text-[10px] text-2xl text-3xl text-4xl text-6xl text-bright-orange text-center text-deep-navy text-deep-navy/80 text-gray-300 text-gray-400 text-gray-500 text-gray-600 text-gray-700 text-left text-lg text-sm text-soft-green text-solar-yellow text-white text-white/70 text-xl text-xs to-blue-50 to-blue-900 to-green-50 to-orange-50 to-solar-yellow to-yellow-50 top-0 tracking-wider transition transition-all transition-colors uppercase via-yellow-50 w-10 w-12 w-36 w-4 w-5 w-6 w-full whitespace-nowrap z-50");
+
+@theme inline {
+  --color-solar-yellow: var(--brand-solar-yellow);
+  --color-deep-navy: var(--brand-deep-navy);
+  --color-bright-orange: var(--brand-bright-orange);
+  --color-soft-green: var(--brand-soft-green);
+  --color-light-gray: var(--brand-light-gray);
+}
+
+:root {
+  color-scheme: light;
+  --brand-solar-yellow: #FACC15;
+  --brand-deep-navy: #07111F;
+  --brand-bright-orange: #C2410C;
+  --brand-soft-green: #0F766E;
+  --brand-light-gray: #E5E7EB;
+  --radius-card: 0.5rem;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #ffffff;
+  color: #07111f;
+  font-family:
+    Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+}
+
+a {
+  text-decoration: none;
+}
+
+.container-wide {
+  max-width: 80rem;
+  margin-inline: auto;
+  padding-inline: 1rem;
+}
+
+@media (min-width: 640px) {
+  .container-wide {
+    padding-inline: 1.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .container-wide {
+    padding-inline: 2rem;
+  }
+}
+
+.surface-card {
+  border: 1px solid rgba(7, 17, 31, 0.18);
+  border-radius: var(--radius-card);
+  background: #f8fafc;
+  box-shadow: 0 18px 45px rgba(7, 17, 31, 0.12);
+}
+
+.focus-ring:focus-visible {
+  outline: 3px solid rgba(249, 115, 22, 0.35);
+  outline-offset: 2px;
+}
+
+.prose-solar p {
+  color: #334155;
+  line-height: 1.75;
+}
+
+.prose-solar ul {
+  margin-left: 1.25rem;
+  list-style: disc;
+}
+
+.text-gray-700 {
+  color: #1f2937;
+}
+
+.text-gray-600 {
+  color: #334155;
+}
+
+.text-gray-500 {
+  color: #475569;
+}
+
+.text-gray-400 {
+  color: #64748b;
+}
+
+.border-gray-100,
+.border-gray-200 {
+  border-color: #cbd5e1;
+}
+
+input,
+select,
+textarea {
+  border-color: #94a3b8;
+  background: #f8fafc;
+  color: #07111f;
+  font-weight: 600;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #64748b;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: var(--brand-bright-orange);
+  box-shadow: 0 0 0 3px rgba(194, 65, 12, 0.18);
+  outline: none;
+}
+
+.hover\:bg-orange-600:hover {
+  background-color: #9a3412;
+}
+
+.hover\:bg-blue-700:hover,
+.hover\:bg-blue-900:hover {
+  background-color: #020617;
+}
+
+.hover\:bg-green-600:hover {
+  background-color: #115e59;
+}

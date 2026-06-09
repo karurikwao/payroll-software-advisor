@@ -1,0 +1,109 @@
+{
+  "primary": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Payroll Cost Calculator",
+      "href": "/tools/payroll-software-savings-calculator/"
+    },
+    {
+      "label": "Questions",
+      "href": "/questions/"
+    },
+    {
+      "label": "Compare",
+      "href": "/compare/"
+    },
+    {
+      "label": "Payroll Software",
+      "href": "/payroll-software/"
+    },
+    {
+      "label": "Providers",
+      "href": "/providers/"
+    },
+    {
+      "label": "Guides",
+      "href": "/guides/"
+    },
+    {
+      "label": "Get My Payroll Report",
+      "href": "/advisor-report/",
+      "highlight": true
+    }
+  ],
+  "footer": {
+    "resources": [
+      {
+        "href": "/tools/payroll-software-savings-calculator/",
+        "label": "Payroll Cost Calculator"
+      },
+      {
+        "href": "/tools/payroll-provider-cost-comparison/",
+        "label": "Provider Cost Comparison"
+      },
+      {
+        "href": "/tools/per-employee-payroll-cost-calculator/",
+        "label": "Per-Employee Cost Calculator"
+      },
+      {
+        "href": "/tools/payroll-implementation-budget-calculator/",
+        "label": "Implementation Budget Calculator"
+      },
+      {
+        "href": "/tools/contractor-vs-employee-payroll-cost-calculator/",
+        "label": "Contractor Payroll Calculator"
+      }
+    ],
+    "explore": [
+      {
+        "href": "/questions/",
+        "label": "Payroll Software Questions"
+      },
+      {
+        "href": "/compare/",
+        "label": "Compare Options"
+      },
+      {
+        "href": "/payroll-software/",
+        "label": "Payroll Software"
+      },
+      {
+        "href": "/providers/",
+        "label": "Find Providers"
+      },
+      {
+        "href": "/guides/",
+        "label": "Payroll Guides"
+      }
+    ],
+    "company": [
+      {
+        "href": "/about/",
+        "label": "About"
+      },
+      {
+        "href": "/contact/",
+        "label": "Contact"
+      },
+      {
+        "href": "/privacy/",
+        "label": "Privacy Policy"
+      },
+      {
+        "href": "/affiliate-disclosure/",
+        "label": "Affiliate Disclosure"
+      },
+      {
+        "href": "/disclaimer/",
+        "label": "Disclaimer"
+      },
+      {
+        "href": "/terms/",
+        "label": "Terms of Service"
+      }
+    ]
+  }
+}

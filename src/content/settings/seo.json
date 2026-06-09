@@ -1,0 +1,24 @@
+{
+  "siteUrl": "https://payrollsoftwareadvisor.com",
+  "defaultTitle": "Payroll Software Advisor - Compare Payroll Software and HR Tools",
+  "defaultDescription": "Compare payroll software calculators, buying guides, provider categories, compliance questions, and educational payroll software comparisons.",
+  "defaultOgImage": "/og-image.svg",
+  "googleSiteVerification": "",
+  "bingSiteVerification": "",
+  "indexNowKey": "",
+  "enableIndexing": true,
+  "enableSitemap": true,
+  "enableRobots": true,
+  "enableOpenGraph": true,
+  "enableStructuredData": true,
+  "ogImages": {
+    "home": "/og-image.svg",
+    "tools": "/og-image.svg",
+    "questions": "/og-image.svg",
+    "comparisons": "/og-image.svg",
+    "guides": "/og-image.svg",
+    "payroll-software": "/og-image.svg",
+    "providers": "/og-image.svg",
+    "default": "/og-image.svg"
+  }
+}

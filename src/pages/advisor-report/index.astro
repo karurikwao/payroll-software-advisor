@@ -1,0 +1,29 @@
+---
+import Breadcrumbs from "@/components/Breadcrumbs.astro";
+import AdvisorReportForm from "@/components/AdvisorReportForm.astro";
+import LeadCaptureForm from "@/components/LeadCaptureForm.astro";
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import { siteSettings } from "@/lib/content";
+---
+
+<BaseLayout title="Payroll Software Advisor Report" description="Generate a payroll software readiness report from your employee count, contractor count, states, payroll workflow, and current monthly cost.">
+  <section class="bg-deep-navy py-12 text-white">
+    <div class="container-wide">
+      <Breadcrumbs items={[{ label: siteSettings.routes?.reportLabel ?? "Advisor Report" }]} />
+      <h1 class="text-4xl font-black md:text-5xl">Payroll Software Readiness Report</h1>
+      <p class="mt-4 max-w-3xl text-lg text-gray-300">Estimate monthly cost, setup priorities, provider-fit questions, and next steps before you request payroll demos.</p>
+    </div>
+  </section>
+
+  <section class="container-wide py-12">
+    <AdvisorReportForm />
+    <div class="mt-10">
+      <LeadCaptureForm
+        title="Save This Payroll Software Profile"
+        subtitle="Send your contact details with this payroll profile so provider follow-up is easier."
+        placementId="bottom-lead"
+        pageSlug="advisor-report"
+      />
+    </div>
+  </section>
+</BaseLayout>

@@ -1,0 +1,78 @@
+{
+  "id": "monthly-plan-vs-per-pay-run-pricing",
+  "title": "Monthly Plan vs Per-Pay-Run Pricing",
+  "path": "monthly-plan-vs-per-pay-run-pricing",
+  "description": "Compare payroll pricing models before you assume a low base fee is the lowest total cost.",
+  "optionA": "Monthly plan pricing",
+  "optionB": "Per-pay-run pricing",
+  "winnerSide": "tie",
+  "winnerSummary": "Monthly pricing can be easier to forecast; per-pay-run pricing may fit low-frequency payroll but can rise with extra runs.",
+  "prosA": [
+    "Predictable monthly cost",
+    "Easier budgeting",
+    "Often simple for recurring payroll"
+  ],
+  "consA": [
+    "May include unused features",
+    "Employee fees still apply",
+    "Annual terms may matter"
+  ],
+  "prosB": [
+    "Can align with actual payroll runs",
+    "May fit simple low-frequency payroll",
+    "Visible cost per run"
+  ],
+  "consB": [
+    "Extra runs add cost",
+    "Off-cycle payroll can surprise",
+    "Budgeting can be less predictable"
+  ],
+  "bestForA": "Businesses running regular payroll and wanting simple monthly budgeting.",
+  "bestForB": "Businesses with infrequent payroll runs and simple payroll needs.",
+  "costConsiderations": "Include off-cycle runs, contractor payments, year-end forms, tax filings, and support in the comparison.",
+  "tableRows": [
+    {
+      "feature": "Budget predictability",
+      "optionA": "Higher",
+      "optionB": "Lower",
+      "winner": "A"
+    },
+    {
+      "feature": "Low-frequency payroll",
+      "optionA": "May be more than needed",
+      "optionB": "Can fit",
+      "winner": "B"
+    },
+    {
+      "feature": "Off-cycle payroll",
+      "optionA": "Plan-dependent",
+      "optionB": "May add cost",
+      "winner": "A"
+    },
+    {
+      "feature": "Quote comparison",
+      "optionA": "Needs employee count",
+      "optionB": "Needs payroll frequency",
+      "winner": "tie"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Should I include bonus runs?",
+      "answer": "Yes. Bonus, correction, and off-cycle payroll runs can affect cost."
+    },
+    {
+      "question": "Is per-pay-run pricing bad?",
+      "answer": "No. It just needs to be modeled against your actual payroll frequency."
+    }
+  ],
+  "monetizationPlacementId": "comparison-affiliate",
+  "lastUpdated": "June 9, 2026",
+  "reviewedBy": "Payroll Software Advisor Editorial Team",
+  "factChecked": true,
+  "sources": [
+    "https://www.irs.gov/businesses/small-businesses-self-employed/employment-taxes",
+    "https://www.dol.gov/general/topic/wages/recordkeeping",
+    "https://www.sba.gov/business-guide/manage-your-business/hire-manage-employees"
+  ]
+}

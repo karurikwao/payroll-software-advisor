@@ -1,0 +1,62 @@
+{
+  "id": "multi-state-payroll-providers",
+  "stateName": "Multi-State Payroll Providers",
+  "stateDescription": "Payroll provider categories for remote teams, distributed employees, local tax questions, and state-by-state payroll setup.",
+  "avgCostPerWatt": "Quote-dependent",
+  "typicalPayback": "3-8 week rollout",
+  "keyIncentives": [
+    "State tax support",
+    "Remote employee setup",
+    "Local tax handling",
+    "Support escalation"
+  ],
+  "sampleInstallers": [
+    {
+      "name": "National payroll providers",
+      "rating": 4.6,
+      "services": [
+        "Multi-state payroll",
+        "Tax filing support",
+        "HR add-ons"
+      ],
+      "financing": [
+        "Custom quotes",
+        "Annual agreements"
+      ],
+      "description": "Useful for businesses with employees in several states."
+    },
+    {
+      "name": "Remote-first payroll platforms",
+      "rating": 4.4,
+      "services": [
+        "Distributed employee setup",
+        "Self-service",
+        "Integrations"
+      ],
+      "financing": [
+        "Monthly subscriptions",
+        "Per-person fees"
+      ],
+      "description": "Useful for remote teams that need clean employee setup and reporting."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can software register my business in every state?",
+      "answer": "Some providers guide registration, but verify responsibilities and advisor needs."
+    },
+    {
+      "question": "Should I ask about local taxes?",
+      "answer": "Yes. Local tax support is a key multi-state payroll question."
+    }
+  ],
+  "quotePlacementId": "installer-quote",
+  "lastUpdated": "June 9, 2026",
+  "reviewedBy": "Payroll Software Advisor Editorial Team",
+  "factChecked": true,
+  "sources": [
+    "https://www.irs.gov/businesses/small-businesses-self-employed/employment-taxes",
+    "https://www.dol.gov/general/topic/wages/recordkeeping",
+    "https://www.sba.gov/business-guide/manage-your-business/hire-manage-employees"
+  ]
+}

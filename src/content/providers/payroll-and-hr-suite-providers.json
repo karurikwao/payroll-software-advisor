@@ -1,0 +1,63 @@
+{
+  "id": "payroll-and-hr-suite-providers",
+  "stateName": "Payroll and HR Suite Providers",
+  "stateDescription": "Broader platforms combining payroll with onboarding, employee records, benefits administration, documents, and HR reporting.",
+  "avgCostPerWatt": "Tiered module pricing",
+  "typicalPayback": "4-10 week rollout",
+  "keyIncentives": [
+    "HRIS records",
+    "Benefits deductions",
+    "Onboarding",
+    "Document workflows"
+  ],
+  "sampleInstallers": [
+    {
+      "name": "All-in-one HR suites",
+      "rating": 4.5,
+      "services": [
+        "Payroll",
+        "HRIS",
+        "Benefits",
+        "Documents"
+      ],
+      "financing": [
+        "Tiered modules",
+        "Implementation fees"
+      ],
+      "description": "Useful for growing teams that want one employee system."
+    },
+    {
+      "name": "PEO-style platforms",
+      "rating": 4.3,
+      "services": [
+        "Payroll",
+        "HR support",
+        "Benefits access"
+      ],
+      "financing": [
+        "Custom service fees",
+        "Contract terms"
+      ],
+      "description": "Useful when the business wants broader HR and compliance support."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is an HR suite always better than payroll-only software?",
+      "answer": "No. It depends on HR complexity, implementation capacity, and budget."
+    },
+    {
+      "question": "Should benefits be in the same system?",
+      "answer": "It can help when deductions, eligibility, and employee records need to sync."
+    }
+  ],
+  "quotePlacementId": "installer-quote",
+  "lastUpdated": "June 9, 2026",
+  "reviewedBy": "Payroll Software Advisor Editorial Team",
+  "factChecked": true,
+  "sources": [
+    "https://www.irs.gov/businesses/small-businesses-self-employed/employment-taxes",
+    "https://www.dol.gov/general/topic/wages/recordkeeping",
+    "https://www.sba.gov/business-guide/manage-your-business/hire-manage-employees"
+  ]
+}

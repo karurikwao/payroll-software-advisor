@@ -1,0 +1,44 @@
+{
+  "id": "questions-to-ask-payroll-vendor",
+  "title": "Questions to Ask a Payroll Software Vendor",
+  "description": "A vendor-demo question list covering pricing, implementation, tax support, contractor payments, HR features, integrations, and cancellation terms.",
+  "path": "questions-to-ask-payroll-vendor",
+  "keyTakeaways": [
+    "Ask for line-item pricing.",
+    "Clarify tax notice and correction support.",
+    "Confirm integrations and cancellation terms in writing."
+  ],
+  "sections": [
+    {
+      "title": "Pricing questions",
+      "content": "Ask about base fees, per-person fees, setup, migration, extra runs, contractors, year-end forms, HR add-ons, and annual discounts or commitments."
+    },
+    {
+      "title": "Workflow questions",
+      "content": "Ask how payroll approvals, time tracking, accounting sync, benefits deductions, employee self-service, and contractor payments work in real scenarios."
+    },
+    {
+      "title": "Risk questions",
+      "content": "Ask who handles tax notices, how corrections are submitted, what data can be exported, and what happens if you leave the provider."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Should I request a written implementation plan?",
+      "answer": "Yes. It helps expose missing setup tasks, data needs, and timing risks."
+    },
+    {
+      "question": "Should I ask about data export?",
+      "answer": "Yes. Payroll records need to remain accessible even if you change systems later."
+    }
+  ],
+  "bannerPlacementId": "guide-banner",
+  "lastUpdated": "June 9, 2026",
+  "reviewedBy": "Payroll Software Advisor Editorial Team",
+  "factChecked": true,
+  "sources": [
+    "https://www.irs.gov/businesses/small-businesses-self-employed/employment-taxes",
+    "https://www.dol.gov/general/topic/wages/recordkeeping",
+    "https://www.sba.gov/business-guide/manage-your-business/hire-manage-employees"
+  ]
+}

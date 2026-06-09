@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Payroll Software Advisor">
+  <rect width="64" height="64" rx="12" fill="#07111F"/>
+  <rect x="14" y="13" width="36" height="28" rx="5" fill="#FACC15"/>
+  <path d="M20 24h24M20 32h14" stroke="#07111F" stroke-width="4" stroke-linecap="round"/>
+  <path d="M16 48h32" stroke="#C2410C" stroke-width="6" stroke-linecap="round"/>
+</svg>

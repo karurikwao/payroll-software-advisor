@@ -1,0 +1,55 @@
+{
+  "id": "what-is-full-service-payroll",
+  "title": "What Is Full-Service Payroll?",
+  "description": "Full-service payroll generally means the provider helps calculate payroll, process payments, file payroll taxes, and prepare year-end forms, subject to proper setup and plan scope.",
+  "category": "Basics",
+  "path": "what-is-full-service-payroll",
+  "quickAnswer": "Full-service payroll generally means the provider helps calculate payroll, process payments, file payroll taxes, and prepare year-end forms, subject to proper setup and plan scope.",
+  "bestFor": [
+    "Owners wanting less manual tax-filing work",
+    "Teams running regular payroll",
+    "Businesses comparing provider promises"
+  ],
+  "notBestFor": [
+    "Businesses that need custom legal or tax advice from the software",
+    "Teams unwilling to verify setup and approval details"
+  ],
+  "scenario": {
+    "title": "Full-service payroll workflow",
+    "details": [
+      "The employer enters accurate employee and tax account details.",
+      "The provider calculates payroll and supports filings within plan scope.",
+      "The employer reviews approvals, notices, and exceptions."
+    ]
+  },
+  "factors": [
+    "Tax filing responsibility",
+    "Deposit timing",
+    "Year-end forms",
+    "Support process",
+    "Correction workflow"
+  ],
+  "faqs": [
+    {
+      "question": "Does full-service payroll remove all employer responsibility?",
+      "answer": "No. The employer still needs accurate setup, timely approvals, and review of payroll records."
+    },
+    {
+      "question": "Is full-service payroll more expensive?",
+      "answer": "It can cost more than self-service tools, but may reduce manual work and filing risk."
+    }
+  ],
+  "relatedQuestions": [
+    "how-much-does-payroll-software-cost",
+    "payroll-software-vs-accountant"
+  ],
+  "ctaPlacementId": "question-inline",
+  "lastUpdated": "June 9, 2026",
+  "reviewedBy": "Payroll Software Advisor Editorial Team",
+  "factChecked": true,
+  "sources": [
+    "https://www.irs.gov/businesses/small-businesses-self-employed/employment-taxes",
+    "https://www.dol.gov/general/topic/wages/recordkeeping",
+    "https://www.sba.gov/business-guide/manage-your-business/hire-manage-employees"
+  ]
+}

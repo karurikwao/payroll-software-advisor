@@ -1,0 +1,22 @@
+---
+import DisclosureNote from "@/components/DisclosureNote.astro";
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import { siteSettings } from "@/lib/content";
+---
+
+<BaseLayout title="Disclaimer" description={`Educational estimate disclaimer for ${siteSettings.siteName}.`}>
+  <section class="bg-deep-navy py-12 text-white">
+    <div class="container-wide">
+      <h1 class="text-4xl font-black md:text-5xl">Disclaimer</h1>
+      <p class="mt-4 max-w-3xl text-lg text-gray-300">Please verify costs, contract terms, provider availability, and quotes with qualified professionals.</p>
+    </div>
+  </section>
+
+  <article class="container-wide prose-solar py-12">
+    <DisclosureNote text={siteSettings.estimateDisclaimer} label="Estimate disclaimer" />
+    <h2 class="mt-8 text-2xl font-black text-deep-navy">No Professional Advice</h2>
+    <p>The site provides educational content only. It is not telecom, tax, legal, network engineering, procurement, or compliance advice.</p>
+    <h2 class="mt-8 text-2xl font-black text-deep-navy">Verify Current Pricing</h2>
+    <p>Provider plans, taxes, regulatory fees, E911 requirements, device pricing, support terms, and cancellation rules can change. Confirm current details before making purchasing decisions.</p>
+  </article>
+</BaseLayout>

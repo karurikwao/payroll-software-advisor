@@ -1,0 +1,19 @@
+{
+  "id": "payroll-software-savings-calculator",
+  "title": "Payroll Software Savings Calculator",
+  "description": "Estimate potential savings from moving manual payroll, accountant coordination, or a legacy provider into a modern payroll platform.",
+  "calculatorType": "generic-savings",
+  "icon": "chart",
+  "path": "payroll-software-savings-calculator",
+  "category": "Cost",
+  "resultPlacementId": "calculator-results",
+  "sidebarPlacementId": "tools-detail-sidebar",
+  "lastUpdated": "June 9, 2026",
+  "reviewedBy": "Payroll Software Advisor Editorial Team",
+  "factChecked": true,
+  "sources": [
+    "https://www.irs.gov/businesses/small-businesses-self-employed/employment-taxes",
+    "https://www.dol.gov/general/topic/wages/recordkeeping",
+    "https://www.sba.gov/business-guide/manage-your-business/hire-manage-employees"
+  ]
+}

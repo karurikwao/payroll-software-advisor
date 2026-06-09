@@ -1,0 +1,22 @@
+{
+  "partners": [
+    {
+      "id": "advisor-site",
+      "name": "Payroll Software Advisor",
+      "description": "Independent payroll software calculators, checklists, and quote-prep workflows.",
+      "url": "/advisor-report/",
+      "logoText": "PSA",
+      "disclosureLabel": "Owned resource",
+      "enabled": true
+    },
+    {
+      "id": "payroll-provider-partners",
+      "name": "Payroll Provider Marketplace",
+      "description": "Compare payroll software categories and prepare consistent questions for vendor demos.",
+      "url": "/providers/",
+      "logoText": "PAY",
+      "disclosureLabel": "Provider comparison",
+      "enabled": true
+    }
+  ]
+}

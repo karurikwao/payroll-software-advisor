@@ -1,0 +1,44 @@
+{
+  "id": "payroll-migration-checklist",
+  "title": "Payroll Migration Checklist",
+  "description": "How to prepare a clean payroll migration from a legacy provider, spreadsheet process, accountant workflow, or HR suite.",
+  "path": "payroll-migration-checklist",
+  "keyTakeaways": [
+    "Confirm export access before canceling old service.",
+    "Validate year-to-date totals.",
+    "Plan first payroll timing with a buffer."
+  ],
+  "sections": [
+    {
+      "title": "Export before you leave",
+      "content": "Download employee records, payroll history, tax filings, year-end forms, contractor payments, and reports while you still have old-system access."
+    },
+    {
+      "title": "Reconcile year-to-date totals",
+      "content": "Year-to-date wage, tax, deduction, and employer contribution totals are critical when switching mid-year."
+    },
+    {
+      "title": "Protect the first run",
+      "content": "Avoid switching during a deadline week when possible. Give the team time to review pay statements, deductions, taxes, and accounting sync."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Should I cancel my old payroll provider immediately?",
+      "answer": "No. Keep access until records, filings, and the first successful new payroll are verified."
+    },
+    {
+      "question": "What is the riskiest migration mistake?",
+      "answer": "Incomplete year-to-date data is one of the most common and costly setup risks."
+    }
+  ],
+  "bannerPlacementId": "guide-banner",
+  "lastUpdated": "June 9, 2026",
+  "reviewedBy": "Payroll Software Advisor Editorial Team",
+  "factChecked": true,
+  "sources": [
+    "https://www.irs.gov/businesses/small-businesses-self-employed/employment-taxes",
+    "https://www.dol.gov/general/topic/wages/recordkeeping",
+    "https://www.sba.gov/business-guide/manage-your-business/hire-manage-employees"
+  ]
+}

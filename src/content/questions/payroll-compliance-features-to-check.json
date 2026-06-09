@@ -1,0 +1,55 @@
+{
+  "id": "payroll-compliance-features-to-check",
+  "title": "Which Payroll Compliance Features Should I Check?",
+  "description": "Check tax filing support, state coverage, wage and hour recordkeeping, new-hire reporting, year-end forms, audit trails, permissions, and data security controls.",
+  "category": "Compliance",
+  "path": "payroll-compliance-features-to-check",
+  "quickAnswer": "Check tax filing support, state coverage, wage and hour recordkeeping, new-hire reporting, year-end forms, audit trails, permissions, and data security controls.",
+  "bestFor": [
+    "Businesses hiring across state lines",
+    "Teams with hourly employees",
+    "Owners worried about payroll mistakes"
+  ],
+  "notBestFor": [
+    "Anyone treating software as a substitute for professional compliance advice",
+    "Companies that have not mapped their payroll jurisdictions"
+  ],
+  "scenario": {
+    "title": "Compliance feature review",
+    "details": [
+      "List every state where employees work.",
+      "Identify hourly, salaried, contractor, tipped, and overtime scenarios.",
+      "Ask each provider exactly which filings and records they support."
+    ]
+  },
+  "factors": [
+    "Tax deposit support",
+    "State and local coverage",
+    "Recordkeeping reports",
+    "Permission controls",
+    "Correction and amendment workflow"
+  ],
+  "faqs": [
+    {
+      "question": "Does payroll software guarantee compliance?",
+      "answer": "No. It can reduce manual work, but the employer still needs accurate setup, records, and review."
+    },
+    {
+      "question": "Why do audit trails matter?",
+      "answer": "They help show who changed payroll data, when changes happened, and what was submitted."
+    }
+  ],
+  "relatedQuestions": [
+    "multi-state-payroll-software",
+    "what-is-full-service-payroll"
+  ],
+  "ctaPlacementId": "question-inline",
+  "lastUpdated": "June 9, 2026",
+  "reviewedBy": "Payroll Software Advisor Editorial Team",
+  "factChecked": true,
+  "sources": [
+    "https://www.irs.gov/businesses/small-businesses-self-employed/employment-taxes",
+    "https://www.dol.gov/general/topic/wages/recordkeeping",
+    "https://www.sba.gov/business-guide/manage-your-business/hire-manage-employees"
+  ]
+}

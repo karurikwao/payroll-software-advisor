@@ -1,0 +1,55 @@
+{
+  "id": "payroll-software-with-time-tracking",
+  "title": "Should Payroll Software Include Time Tracking?",
+  "description": "Time tracking is useful when hourly employees, overtime, job costing, locations, approvals, and schedule rules need to feed payroll accurately.",
+  "category": "Time Tracking",
+  "path": "payroll-software-with-time-tracking",
+  "quickAnswer": "Time tracking is useful when hourly employees, overtime, job costing, locations, approvals, and schedule rules need to feed payroll accurately.",
+  "bestFor": [
+    "Businesses with hourly teams",
+    "Restaurants, field teams, and service companies",
+    "Owners manually entering hours"
+  ],
+  "notBestFor": [
+    "Teams with only salaried employees and no time approvals",
+    "Businesses already satisfied with a separate time system"
+  ],
+  "scenario": {
+    "title": "Hourly payroll workflow",
+    "details": [
+      "Employees clock in through a time tool.",
+      "Managers approve hours.",
+      "Approved hours flow into payroll with fewer manual edits."
+    ]
+  },
+  "factors": [
+    "Overtime rules",
+    "Break tracking",
+    "Manager approvals",
+    "Job or location codes",
+    "Payroll sync accuracy"
+  ],
+  "faqs": [
+    {
+      "question": "Is built-in time tracking always better?",
+      "answer": "Not always. A dedicated time system may be stronger, but integration quality matters."
+    },
+    {
+      "question": "Can time tracking reduce payroll errors?",
+      "answer": "It can reduce manual entry mistakes when approvals and sync rules are configured well."
+    }
+  ],
+  "relatedQuestions": [
+    "payroll-compliance-features-to-check",
+    "best-payroll-software-for-small-business"
+  ],
+  "ctaPlacementId": "question-inline",
+  "lastUpdated": "June 9, 2026",
+  "reviewedBy": "Payroll Software Advisor Editorial Team",
+  "factChecked": true,
+  "sources": [
+    "https://www.irs.gov/businesses/small-businesses-self-employed/employment-taxes",
+    "https://www.dol.gov/general/topic/wages/recordkeeping",
+    "https://www.sba.gov/business-guide/manage-your-business/hire-manage-employees"
+  ]
+}

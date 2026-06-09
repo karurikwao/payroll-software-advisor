@@ -1,0 +1,44 @@
+{
+  "id": "payroll-software-buying-guide",
+  "title": "Payroll Software Buying Guide",
+  "description": "A practical checklist for comparing payroll software providers, HR suites, contractor tools, and payroll service models.",
+  "path": "payroll-software-buying-guide",
+  "keyTakeaways": [
+    "Start with employee count, contractor count, pay schedules, and states.",
+    "Compare total first-year cost, not only base fees.",
+    "Ask who handles filings, corrections, notices, and year-end forms."
+  ],
+  "sections": [
+    {
+      "title": "Map your payroll reality first",
+      "content": "Before demos, list employee types, contractors, pay frequencies, states, benefits, time tracking, accounting software, and approval workflow. A clean baseline makes provider quotes easier to compare."
+    },
+    {
+      "title": "Compare support scope",
+      "content": "Ask whether support covers tax notices, amendments, year-end forms, new-hire reporting, integrations, and implementation. Support promises should be written in the quote or plan notes."
+    },
+    {
+      "title": "Model the first year",
+      "content": "Include monthly base fees, per-person charges, setup, migration, add-ons, extra payroll runs, year-end forms, and any required annual commitments."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How many demos should I run?",
+      "answer": "Two or three focused demos are usually more useful than a long unstructured vendor list."
+    },
+    {
+      "question": "What should I bring to a payroll demo?",
+      "answer": "Bring employee counts, states, pay schedules, integrations, benefits needs, and current payroll pain points."
+    }
+  ],
+  "bannerPlacementId": "guide-banner",
+  "lastUpdated": "June 9, 2026",
+  "reviewedBy": "Payroll Software Advisor Editorial Team",
+  "factChecked": true,
+  "sources": [
+    "https://www.irs.gov/businesses/small-businesses-self-employed/employment-taxes",
+    "https://www.dol.gov/general/topic/wages/recordkeeping",
+    "https://www.sba.gov/business-guide/manage-your-business/hire-manage-employees"
+  ]
+}

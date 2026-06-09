@@ -1,0 +1,19 @@
+{
+  "id": "per-employee-payroll-cost-calculator",
+  "title": "Per-Employee Payroll Cost Calculator",
+  "description": "Model payroll platform cost against employee count, contractor count, monthly base fees, and one-time implementation work.",
+  "calculatorType": "generic-cost-comparison",
+  "icon": "card",
+  "path": "per-employee-payroll-cost-calculator",
+  "category": "Pricing",
+  "resultPlacementId": "calculator-results",
+  "sidebarPlacementId": "tools-detail-sidebar",
+  "lastUpdated": "June 9, 2026",
+  "reviewedBy": "Payroll Software Advisor Editorial Team",
+  "factChecked": true,
+  "sources": [
+    "https://www.irs.gov/businesses/small-businesses-self-employed/employment-taxes",
+    "https://www.dol.gov/general/topic/wages/recordkeeping",
+    "https://www.sba.gov/business-guide/manage-your-business/hire-manage-employees"
+  ]
+}
